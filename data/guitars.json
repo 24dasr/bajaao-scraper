@@ -3,11 +3,11 @@
     "id": "fender-squier-sonic-stratocaster-electric-guitar",
     "name": "Fender Squier Sonic Stratocaster Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 19650,
-    "originalPrice": 19650,
+    "currentPrice": 22648,
+    "originalPrice": 22648,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0373202511_540x.jpg?v=1779350696&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar?variant=1130264100888",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/rotated-image_a5af9ec3-7d87-4499-a482-7cee0226838e_540x.jpg?v=1791265556&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar?variant=46163381682355",
     "inStock": true,
     "priceHistory": [
       {
@@ -453,6 +453,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 19650
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 22648
       }
     ],
     "firstSeen": "2026-02-28T10:34:35.868Z"
@@ -519,11 +523,11 @@
     "id": "henrix-st-6-string-strat-style-electric-guitar",
     "name": "Henrix ST 6 String Strat Style Electric Guitar",
     "brand": "Henrix",
-    "currentPrice": 6999,
-    "originalPrice": 6999,
+    "currentPrice": 8623,
+    "originalPrice": 8623,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/henrix-electric-guitars-black-standard-henrix-st-6-string-strat-style-electric-guitar-1173510046_540x.jpg?v=1769760734&width=1500",
-    "productUrl": "https://www.bajaao.com/products/henrix-st-6-string-strat-style-electric-guitar?variant=43078371410099",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/HEN-STRD-BUN_2959390c-246a-4f2b-8f2b-e74a012db406_540x.jpg?v=1774935731&width=1500",
+    "productUrl": "https://www.bajaao.com/products/henrix-st-6-string-strat-style-electric-guitar?variant=43078619758771",
     "inStock": true,
     "priceHistory": [
       {
@@ -617,6 +621,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 6999
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 8623
       }
     ],
     "firstSeen": "2026-02-28T10:34:35.868Z"
@@ -625,11 +633,11 @@
     "id": "fender-fsr-squier-sonic-stratocaster-electric-guitar",
     "name": "Fender FSR Squier Sonic Stratocaster Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 20500,
-    "originalPrice": 20500,
+    "currentPrice": 23560,
+    "originalPrice": 23560,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0373152557_540x.jpg?v=1779363751&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-fsr-squier-sonic-stratocaster-electric-guitar?variant=44607645909171",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0373202517_540x.jpg?v=1779364710&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-fsr-squier-sonic-stratocaster-electric-guitar?variant=44607646236851",
     "inStock": true,
     "priceHistory": [
       {
@@ -1007,6 +1015,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 20500
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 23560
       }
     ],
     "firstSeen": "2026-02-28T10:34:35.868Z"
@@ -1506,8 +1518,8 @@
     "currentPrice": 12799,
     "originalPrice": 12799,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/vault-electric-guitars-transparent-black-walnut-vault-rg1-soloist-premium-electric-guitar-29904527425715_540x.jpg?v=1769755704&width=1500",
-    "productUrl": "https://www.bajaao.com/products/vault-rg1rw-rg-style-electric-guitar?variant=40337845420211",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/vault-electric-guitars-matt-black-indian-laurel-vault-rg1-soloist-premium-electric-guitar-1172620328_540x.jpg?v=1769758830&width=1500",
+    "productUrl": "https://www.bajaao.com/products/vault-rg1rw-rg-style-electric-guitar?variant=44535900635315",
     "inStock": true,
     "priceHistory": [
       {
@@ -1564,8 +1576,8 @@
     "currentPrice": 57000,
     "originalPrice": 57000,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/prs-electric-guitars-charcoal-prs-se-ch-44-6-string-electric-guitar-with-gigbag-1202747274_540x.jpg?v=1768045432&width=1500",
-    "productUrl": "https://www.bajaao.com/products/prs-se-ch-44-6-string-electric-guitar-with-gigbag?variant=45107496255667",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/prs-electric-guitars-vintage-cherry-prs-se-ch-44-6-string-electric-guitar-with-gigbag-1202761100_540x.jpg?v=1768045568&width=1500",
+    "productUrl": "https://www.bajaao.com/products/prs-se-ch-44-6-string-electric-guitar-with-gigbag?variant=45107699253427",
     "inStock": true,
     "priceHistory": [
       {
@@ -1800,8 +1812,8 @@
     "currentPrice": 15800,
     "originalPrice": 15800,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-black-cort-g115se-6-string-electric-guitar-1106226987_540x.jpg?v=1768444950&width=1500",
-    "productUrl": "https://www.bajaao.com/products/cort-g115se-6-string-electric-guitar?variant=44347357135027",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-2-tone-sunburst-cort-g115se-6-string-electric-guitar-1106227006_540x.jpg?v=1768445059&width=1500",
+    "productUrl": "https://www.bajaao.com/products/cort-g115se-6-string-electric-guitar?variant=44347357167795",
     "inStock": true,
     "priceHistory": [
       {
@@ -2615,11 +2627,11 @@
     "id": "fender-player-ii-stratocaster-6-string-electric-guitar",
     "name": "Fender Player II Stratocaster 6 String Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 105450,
-    "originalPrice": 105450,
+    "currentPrice": 102600,
+    "originalPrice": 102600,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0140542506_ec16546a-99f0-44dd-9ed7-fbf175c6da94_540x.jpg?v=1792485854&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-player-ii-stratocaster-6-string-electric-guitar?variant=44191655985331",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0140512518_e5f152da-7d6c-46e6-84b7-2cf103b977bb_540x.jpg?v=1792484822&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-player-ii-stratocaster-6-string-electric-guitar?variant=44191670796467",
     "inStock": true,
     "priceHistory": [
       {
@@ -3013,6 +3025,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 105450
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 102600
       }
     ],
     "firstSeen": "2026-02-28T10:34:35.868Z"
@@ -3024,8 +3040,8 @@
     "currentPrice": 19000,
     "originalPrice": 19000,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-dakota-red-fender-debut-collection-stratocaster-6-string-electric-guitar-1170452338_540x.jpg?v=1768304587&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-debut-collection-stratocaster-6-string-electric-guitar?variant=44725148549299",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-sea-foam-green-fender-debut-collection-stratocaster-6-string-electric-guitar-1212430570_540x.jpg?v=1768124707&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-debut-collection-stratocaster-6-string-electric-guitar?variant=44777778938035",
     "inStock": true,
     "priceHistory": [
       {
@@ -3193,11 +3209,11 @@
     "id": "fender-squier-debut-telecaster-electric-guitar",
     "name": "Fender Squier Debut Telecaster Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 19485,
-    "originalPrice": 19485,
+    "currentPrice": 19216,
+    "originalPrice": 19216,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0379670503-BUN_540x.jpg?v=1773214402&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-telecaster-electric-guitar?variant=44367544484019",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0379670506-BUN_540x.jpg?v=1773214879&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-telecaster-electric-guitar?variant=44367544516787",
     "inStock": true,
     "priceHistory": [
       {
@@ -3535,6 +3551,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 19485
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 19216
       }
     ],
     "firstSeen": "2026-02-28T10:34:35.868Z"
@@ -4213,11 +4233,11 @@
     "id": "fender-squier-electric-guitar-affinity-series-telecaster",
     "name": "Fender Squier Affinity Series Telecaster Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 29900,
-    "originalPrice": 29900,
+    "currentPrice": 26773,
+    "originalPrice": 26773,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0378203550_540x.jpg?v=1772625967&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-electric-guitar-affinity-series-telecaster?variant=41381482004659",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0378203500_540x.jpg?v=1772625967&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-electric-guitar-affinity-series-telecaster?variant=41381483577523",
     "inStock": true,
     "priceHistory": [
       {
@@ -4443,6 +4463,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 29900
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 26773
       }
     ],
     "firstSeen": "2026-02-28T10:34:35.868Z"
@@ -4852,8 +4876,8 @@
     "currentPrice": 21689,
     "originalPrice": 21689,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-california-blue-indian-laurel-single-fender-squier-sonic-mustang-hh-6-string-electric-guitar-1219047651_540x.jpg?v=1772003127&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-mustang-hh-electric-guitar?variant=12886539305032",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-flash-pink-maple-single-fender-squier-sonic-mustang-hh-6-string-electric-guitar-1219047657_540x.jpg?v=1770048341&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-mustang-hh-electric-guitar?variant=12886539272264",
     "inStock": true,
     "priceHistory": [
       {
@@ -5209,11 +5233,11 @@
     "id": "fender-squier-sonic-telecaster-electric-guitar",
     "name": "Fender Squier Sonic Telecaster 6 String Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 21689,
-    "originalPrice": 21689,
+    "currentPrice": 28279,
+    "originalPrice": 28279,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0373453550_540x.jpg?v=1784522797&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-telecaster-electric-guitar?variant=37516630556851",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0373451558-PRO-BUN_540x.jpg?v=1784524474&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-telecaster-electric-guitar?variant=44404260602035",
     "inStock": true,
     "priceHistory": [
       {
@@ -5503,6 +5527,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 21689
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 28279
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -5703,11 +5731,11 @@
     "id": "fender-squier-debut-stratocaster-electric-guitar",
     "name": "Fender Squier Debut Stratocaster Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 15815,
-    "originalPrice": 15815,
+    "currentPrice": 17094,
+    "originalPrice": 17094,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0379600503_075bbf74-df30-478e-b973-cf0dd1dc5de0_540x.jpg?v=1781588123&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-stratocaster-electric-guitar?variant=43866989723827",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-fender-squier-debut-stratocaster-electric-guitar-1176056358_540x.jpg?v=1768248151&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-stratocaster-electric-guitar?variant=44367552151731",
     "inStock": true,
     "priceHistory": [
       {
@@ -6169,6 +6197,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 15815
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 17094
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -6177,11 +6209,11 @@
     "id": "fender-squier-sonic-mustang-electric-guitar",
     "name": "Fender Squier Sonic Mustang 6 String Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 19990,
-    "originalPrice": 19990,
+    "currentPrice": 21269,
+    "originalPrice": 21269,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-2-color-sunburst-single-fender-squier-sonic-mustang-6-string-electric-guitar-1209649931_540x.jpg?v=1769755554&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-mustang-electric-guitar?variant=42587692892339",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-2-color-sunburst-standard-fender-squier-sonic-mustang-6-string-electric-guitar-1209697525_540x.jpg?v=1769755554&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-mustang-electric-guitar?variant=44404297597107",
     "inStock": true,
     "priceHistory": [
       {
@@ -6263,6 +6295,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 19990
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 21269
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -7053,11 +7089,11 @@
     "id": "fender-player-ii-telecaster-6-string-electric-guitar",
     "name": "Fender Player II Telecaster 6 String Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 102600,
-    "originalPrice": 102600,
+    "currentPrice": 106875,
+    "originalPrice": 106875,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-polar-white-rosewood-ss-fender-player-ii-telecaster-6-string-electric-guitar-1175678726_540x.png?v=1769755010&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-player-ii-telecaster-6-string-electric-guitar?variant=44107632312499",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/rotated-image_2e9456ad-9b46-4835-bc0d-7053566c6abe_540x.jpg?v=1793882782&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-player-ii-telecaster-6-string-electric-guitar?variant=46391023403187",
     "inStock": true,
     "priceHistory": [
       {
@@ -7291,6 +7327,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 102600
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 106875
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -7299,11 +7339,11 @@
     "id": "fender-american-vintage-ii-1973-stratocaster-6-string-electric-guitar",
     "name": "Fender American Vintage II 1973 Stratocaster 6 String Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 256195,
-    "originalPrice": 256195,
+    "currentPrice": 251000,
+    "originalPrice": 251000,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-aged-natural-fender-american-vintage-ii-1973-stratocaster-6-string-electric-guitar-1176016677_540x.png?v=1769755230&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-american-vintage-ii-1973-stratocaster-6-string-electric-guitar?variant=44165625020595",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-mocha-fender-american-vintage-ii-1973-stratocaster-6-string-electric-guitar-1102607747_540x.jpg?v=1769755230&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-american-vintage-ii-1973-stratocaster-6-string-electric-guitar?variant=44300659753139",
     "inStock": true,
     "priceHistory": [
       {
@@ -7429,6 +7469,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 256195
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 251000
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -7462,8 +7506,8 @@
     "currentPrice": 297825,
     "originalPrice": 297825,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-noble-blue-hss-ebony-fender-american-ultra-ii-stratocaster-6-string-electric-guitar-1102607685_540x.jpg?v=1769755024&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-american-ultra-ii-stratocaster-hss-6-string-electric-guitar?variant=44300707332275",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-sinister-red-hss-maple-fender-american-ultra-ii-stratocaster-6-string-electric-guitar-1102607725_540x.jpg?v=1772690025&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-american-ultra-ii-stratocaster-hss-6-string-electric-guitar?variant=44300707430579",
     "inStock": true,
     "priceHistory": [
       {
@@ -7701,11 +7745,11 @@
     "id": "fender-squier-sonic-stratocaster-electric-guitar-with-bag-polishing-cloth-strap-tuner-pick-and-ebook",
     "name": "Fender Squier Sonic Stratocaster Electric Guitar with Bag,Polishing Cloth, Strap, Tuner, Pick and Ebook",
     "brand": "Fender",
-    "currentPrice": 25649,
-    "originalPrice": 25649,
+    "currentPrice": 22968,
+    "originalPrice": 22968,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-sss-fsr-surf-green-maple-fender-squier-sonic-stratocaster-electric-guitar-with-bag-polishing-cloth-strap-tuner-pick-and-ebook-1146055863_540x.jpg?v=1769755069&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar-with-bag-polishing-cloth-strap-tuner-pick-and-ebook?variant=44491267080371",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0373202580-STD-BUN_49574041-83ad-45fc-bd06-01919ed201de_540x.jpg?v=1769755069&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar-with-bag-polishing-cloth-strap-tuner-pick-and-ebook?variant=44491267276979",
     "inStock": true,
     "priceHistory": [
       {
@@ -7871,6 +7915,10 @@
       {
         "date": "2026-11-24T09:01:42.879Z",
         "price": 25649
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 22968
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -7904,8 +7952,8 @@
     "currentPrice": 99750,
     "originalPrice": 99750,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/prs-electric-guitars-faded-blue-prs-se-mccarty-594-6-string-electric-guitar-with-gigbag-32608448118963_540x.jpg?v=1769755339&width=1500",
-    "productUrl": "https://www.bajaao.com/products/prs-se-mccarty-594-6-string-electric-guitar-with-gigbag?variant=42290971410611",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/prs-electric-guitars-charcoal-prs-se-mccarty-594-6-string-electric-guitar-with-gigbag-1211243821_540x.jpg?v=1769755339&width=1500",
+    "productUrl": "https://www.bajaao.com/products/prs-se-mccarty-594-6-string-electric-guitar-with-gigbag?variant=42853530992819",
     "inStock": true,
     "priceHistory": [
       {
@@ -8083,11 +8131,11 @@
     "id": "ibanez-grg120qasp-rg-gio-series-6-string-electric-guitar",
     "name": "Ibanez GRG120QASP RG Gio Series 6 String Electric Guitar",
     "brand": "Ibanez",
-    "currentPrice": 32200,
-    "originalPrice": 32200,
+    "currentPrice": 37501,
+    "originalPrice": 37501,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-blue-gradation-ibanez-grg120qasp-rg-gio-series-6-string-electric-guitar-1177111576_540x.jpg?v=1769755125&width=1500",
-    "productUrl": "https://www.bajaao.com/products/ibanez-grg120qasp-rg-gio-series-6-string-electric-guitar?variant=42341290999987",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/IBA-GRG120QASPBKG_540x.jpg?v=1772084378&width=1500",
+    "productUrl": "https://www.bajaao.com/products/ibanez-grg120qasp-rg-gio-series-6-string-electric-guitar?variant=45270817439923",
     "inStock": true,
     "priceHistory": [
       {
@@ -8173,6 +8221,10 @@
       {
         "date": "2026-12-09T10:21:53.113Z",
         "price": 32200
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 37501
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -8377,11 +8429,11 @@
     "id": "ibanez-grg320fa-rg-6-string-electric-guitar",
     "name": "Ibanez GRG320FA RG Series 6 String Electric Guitar",
     "brand": "Ibanez",
-    "currentPrice": 46100,
-    "originalPrice": 46100,
+    "currentPrice": 48666,
+    "originalPrice": 48666,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/IBA-GRG320FATBS_540x.jpg?v=1784627777&width=1500",
-    "productUrl": "https://www.bajaao.com/products/ibanez-grg320fa-rg-6-string-electric-guitar?variant=43052843073715",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/IBA-GRG320FATKS_540x.jpg?v=1784627810&width=1500",
+    "productUrl": "https://www.bajaao.com/products/ibanez-grg320fa-rg-6-string-electric-guitar?variant=43052843106483",
     "inStock": true,
     "priceHistory": [
       {
@@ -8427,6 +8479,10 @@
       {
         "date": "2026-12-09T10:21:53.113Z",
         "price": 46100
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 48666
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -8476,8 +8532,8 @@
     "currentPrice": 72155,
     "originalPrice": 72155,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-black-cort-g300-pro-g-series-6-string-electric-guitar-1178988347_540x.jpg?v=1768368820&width=1500",
-    "productUrl": "https://www.bajaao.com/products/cort-g-series-g300-pro-6-string-electric-guitar?variant=41470620598451",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-metallic-gold-cort-g300-pro-g-series-6-string-electric-guitar-1191862852_540x.jpg?v=1768296341&width=1500",
+    "productUrl": "https://www.bajaao.com/products/cort-g-series-g300-pro-6-string-electric-guitar?variant=42392192745651",
     "inStock": true,
     "priceHistory": [
       {
@@ -9325,11 +9381,11 @@
     "id": "ibanez-grg121dx-bkf-electric-guitar-flat-black",
     "name": "Ibanez GRG121DX RG Gio Series Electric Guitar",
     "brand": "Ibanez",
-    "currentPrice": 30500,
-    "originalPrice": 30500,
+    "currentPrice": 32900,
+    "originalPrice": 32900,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/IBANEZGRG121DXWNF_5b2b91c2-7fdd-4ab3-9733-1d378e9bc09e_540x.jpg?v=1773475467&width=1500",
-    "productUrl": "https://www.bajaao.com/products/ibanez-grg121dx-bkf-electric-guitar-flat-black?variant=15118995651",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/IBANEZGRG121DXBKF_540x.jpg?v=1773475467&width=1500",
+    "productUrl": "https://www.bajaao.com/products/ibanez-grg121dx-bkf-electric-guitar-flat-black?variant=6376588291",
     "inStock": true,
     "priceHistory": [
       {
@@ -9487,6 +9543,10 @@
       {
         "date": "2026-12-09T10:21:53.113Z",
         "price": 30500
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 32900
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -9715,11 +9775,11 @@
     "id": "fender-american-professional-ii-stratocaster-hss-rosewood-fretboard-electric-guitar",
     "name": "Fender American Professional II Stratocaster HSS Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 236550,
-    "originalPrice": 236550,
+    "currentPrice": 197000,
+    "originalPrice": 197000,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-3-tone-sunburst-rosewood-fender-american-professional-ii-stratocaster-hss-electric-guitar-28395837096115_540x.jpg?v=1745821851&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-american-professional-ii-stratocaster-hss-rosewood-fretboard-electric-guitar?variant=39616619741363",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-sienna-sunburst-maple-fender-american-professional-ii-stratocaster-hss-electric-guitar-29085543137459_540x.jpg?v=1751289433&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-american-professional-ii-stratocaster-hss-rosewood-fretboard-electric-guitar?variant=40047589687475",
     "inStock": true,
     "priceHistory": [
       {
@@ -9813,6 +9873,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 236550
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 197000
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -10041,11 +10105,11 @@
     "id": "fender-traditional-60s-jazz-4-string-electric-bass-guitar",
     "name": "Fender Traditional '60S Jazz 4 String Electric Bass Guitar",
     "brand": "Fender",
-    "currentPrice": 106875,
-    "originalPrice": 106875,
+    "currentPrice": 102600,
+    "originalPrice": 102600,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-fender-traditional-60s-jazz-4-string-electric-bass-guitar-34080566608051_540x.jpg?v=1704773196&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-traditional-60s-jazz-4-string-electric-bass-guitar?variant=42943664226483",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-olympic-white-fender-traditional-60s-jazz-4-string-electric-bass-guitar-34080655474867_540x.jpg?v=1704774108&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-traditional-60s-jazz-4-string-electric-bass-guitar?variant=42943665897651",
     "inStock": true,
     "priceHistory": [
       {
@@ -10095,6 +10159,10 @@
       {
         "date": "2026-11-26T07:28:50.814Z",
         "price": 106875
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 102600
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -10184,8 +10252,8 @@
     "currentPrice": 188100,
     "originalPrice": 188100,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-2-color-sunburst-maple-fender-limited-edition-american-performer-timber-stratocaster-6-string-electric-guitar-1175675709_540x.png?v=1769754966&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-limited-edition-american-performer-timber-stratocaster-6-string-electric-guitar?variant=44191172001971",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-honey-burst-rosewood-fender-limited-edition-american-performer-timber-stratocaster-6-string-electric-guitar-1175675703_540x.png?v=1769754966&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-limited-edition-american-performer-timber-stratocaster-6-string-electric-guitar?variant=44191177277619",
     "inStock": true,
     "priceHistory": [
       {
@@ -10317,11 +10385,11 @@
     "id": "fender-american-ultra-ii-telecaster-6-string-electric-guitar",
     "name": "Fender American Ultra II Telecaster 6 String Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 292125,
-    "originalPrice": 292125,
+    "currentPrice": 279000,
+    "originalPrice": 279000,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-solar-flare-ebony-fender-american-ultra-ii-telecaster-6-string-electric-guitar-1105457844_540x.jpg?v=1768439789&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-american-ultra-ii-telecaster-6-string-electric-guitar?variant=44340301103283",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-texas-tea-ebony-fender-american-ultra-ii-telecaster-6-string-electric-guitar-1211858673_540x.jpg?v=1768063687&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-american-ultra-ii-telecaster-6-string-electric-guitar?variant=45184134873267",
     "inStock": true,
     "priceHistory": [
       {
@@ -10351,6 +10419,10 @@
       {
         "date": "2026-11-22T05:46:22.394Z",
         "price": 292125
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 279000
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -10381,11 +10453,11 @@
     "id": "fender-standard-stratocaster-6-string-electric-guitars",
     "name": "Fender Standard Stratocaster 6 String Electric Guitars",
     "brand": "Fender",
-    "currentPrice": 66880,
-    "originalPrice": 66880,
+    "currentPrice": 63000,
+    "originalPrice": 63000,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-olympic-white-maple-sss-fender-standard-stratocaster-6-string-electric-guitars-1161428074_540x.jpg?v=1769754950&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-standard-stratocaster-6-string-electric-guitars?variant=44669175496883",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-black-indian-laurel-hss-fender-standard-stratocaster-6-string-electric-guitars-1161438481_540x.jpg?v=1769754950&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-standard-stratocaster-6-string-electric-guitars?variant=44669316169907",
     "inStock": true,
     "priceHistory": [
       {
@@ -10399,6 +10471,10 @@
       {
         "date": "2026-09-06T03:38:07.174Z",
         "price": 66880
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 63000
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -10457,11 +10533,11 @@
     "id": "fender-fsr-squier-sonic-telecaster-6-string-electric-guitar",
     "name": "Fender FSR Squier Sonic Telecaster 6 String Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 21517,
-    "originalPrice": 21517,
+    "currentPrice": 22797,
+    "originalPrice": 22797,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0373450557_540x.jpg?v=1772739218&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-fsr-squier-sonic-telecaster-6-string-electric-guitar?variant=44782346207411",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0373450557-STD-BUN_540x.jpg?v=1772739377&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-fsr-squier-sonic-telecaster-6-string-electric-guitar?variant=44782346240179",
     "inStock": true,
     "priceHistory": [
       {
@@ -10547,6 +10623,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 21517
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 22797
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -10959,11 +11039,11 @@
     "id": "vault-lp1mn-lp-style-electric-guitar",
     "name": "Vault LP1 Les Paul Style Electric Guitar",
     "brand": "Vault",
-    "currentPrice": 12199,
-    "originalPrice": 12199,
+    "currentPrice": 13999,
+    "originalPrice": 13999,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/vault-electric-guitars-tobacco-sunburst-vault-lp1-les-paul-style-electric-guitar-1093196859_540x.jpg?v=1768358993&width=1500",
-    "productUrl": "https://www.bajaao.com/products/vault-lp1mn-lp-style-electric-guitar?variant=34152197326",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/c318e3f4-7c50-4dcf-b4a6-4d9907ae6876_dba29d76-d1b6-4f24-9e7c-5859f28b8681_540x.png?v=1786186085&width=1500",
+    "productUrl": "https://www.bajaao.com/products/vault-lp1mn-lp-style-electric-guitar?variant=45082267615411",
     "inStock": true,
     "priceHistory": [
       {
@@ -11025,6 +11105,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 12199
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 13999
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -11310,8 +11394,8 @@
     "currentPrice": 94240,
     "originalPrice": 94240,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/PRS-CU4FXRXN1BG_540x.jpg?v=1789108080&width=1500",
-    "productUrl": "https://www.bajaao.com/products/prs-se-custom-24-6-string-electric-guitar-with-gigbag?variant=45107978010803",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/PRS-CU4FXRXN1CG_540x.jpg?v=1789108118&width=1500",
+    "productUrl": "https://www.bajaao.com/products/prs-se-custom-24-6-string-electric-guitar-with-gigbag?variant=45107979813043",
     "inStock": true,
     "priceHistory": [
       {
@@ -11332,8 +11416,8 @@
     "currentPrice": 89680,
     "originalPrice": 89680,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/prs-electric-guitars-mccarty-tobacco-sunburst-prs-se-david-grissom-electric-guitar-with-gigbag-1202784248_540x.jpg?v=1768045807&width=1500",
-    "productUrl": "https://www.bajaao.com/products/prs-se-david-grissom-electric-guitar-with-gigbag?variant=45108003537075",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/prs-electric-guitars-vintage-cherry-prs-se-david-grissom-electric-guitar-with-gigbag-1202784247_540x.jpg?v=1768045830&width=1500",
+    "productUrl": "https://www.bajaao.com/products/prs-se-david-grissom-electric-guitar-with-gigbag?variant=45108003569843",
     "inStock": true,
     "priceHistory": [
       {
@@ -11347,11 +11431,11 @@
     "id": "ibanez-az22s1f-az-series-6-string-electric-guitar",
     "name": "Ibanez AZ22S1F AZ Series 6 String Electric Guitar",
     "brand": "Ibanez",
-    "currentPrice": 50100,
-    "originalPrice": 50100,
+    "currentPrice": 52897,
+    "originalPrice": 52897,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-transparent-black-sunburst-ibanez-az22s1f-az-series-6-string-electric-guitar-1176751040_540x.jpg?v=1768111251&width=1500",
-    "productUrl": "https://www.bajaao.com/products/ibanez-az22s1f-az-series-6-string-electric-guitar?variant=44346561921203",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-transparent-turquoise-burst-ibanez-az22s1f-az-series-6-string-electric-guitar-1176751032_540x.jpg?v=1768111132&width=1500",
+    "productUrl": "https://www.bajaao.com/products/ibanez-az22s1f-az-series-6-string-electric-guitar?variant=44346561953971",
     "inStock": true,
     "priceHistory": [
       {
@@ -11405,6 +11489,10 @@
       {
         "date": "2026-12-09T10:21:53.113Z",
         "price": 50100
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 52897
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -11438,8 +11526,8 @@
     "currentPrice": 230850,
     "originalPrice": 230850,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-dark-night-fender-american-professional-ii-telecaster-electric-guitar-1175958217_540x.png?v=1769755555&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-american-professional-ii-telecaster-rosewood-fretboard-electric-guitar?variant=40683463835827",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-olympic-white-fender-american-professional-ii-telecaster-electric-guitar-1170452372_540x.jpg?v=1769755555&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-american-professional-ii-telecaster-rosewood-fretboard-electric-guitar?variant=44724759396531",
     "inStock": true,
     "priceHistory": [
       {
@@ -11604,8 +11692,8 @@
     "currentPrice": 52897,
     "originalPrice": 52897,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-violin-sunburst-ibanez-az24s1f-az-series-6-string-electric-guitar-1176751020_540x.jpg?v=1768111088&width=1500",
-    "productUrl": "https://www.bajaao.com/products/ibanez-az24s1f-az-series-6-string-electric-guitar?variant=44347339374771",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-transparent-black-sunburst-ibanez-az24s1f-az-series-6-string-electric-guitar-1206414032_540x.jpg?v=1768178479&width=1500",
+    "productUrl": "https://www.bajaao.com/products/ibanez-az24s1f-az-series-6-string-electric-guitar?variant=45140184203443",
     "inStock": true,
     "priceHistory": [
       {
@@ -13259,11 +13347,11 @@
     "id": "fender-squier-sonic-stratocaster-electric-guitar-with-guitar-amplifier-gigbag-polishing-cloth-strap-tuner-pick-cable-and-ebook",
     "name": "Fender Squier Sonic Stratocaster Electric Guitar with Guitar Amplifier, Gigbag,Polishing Cloth, Strap, Tuner, Pick, Cable and Ebook",
     "brand": "Fender",
-    "currentPrice": 25219,
-    "originalPrice": 25219,
+    "currentPrice": 26408,
+    "originalPrice": 26408,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-sss-fsr-surf-green-maple-fender-squier-sonic-stratocaster-electric-guitar-with-guitar-amplifier-gigbag-polishing-cloth-strap-tuner-pick-cable-and-ebook-1146500839_540x.jpg?v=1769755079&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar-with-guitar-amplifier-gigbag-polishing-cloth-strap-tuner-pick-cable-and-ebook?variant=44493053821107",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-0373202580-PRO-BUN_540x.jpg?v=1769755079&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar-with-guitar-amplifier-gigbag-polishing-cloth-strap-tuner-pick-cable-and-ebook?variant=44493053952179",
     "inStock": true,
     "priceHistory": [
       {
@@ -13605,6 +13693,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 25219
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 26408
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -13665,11 +13757,11 @@
     "id": "fender-american-professional-classic-stratocaster-6-string-electric-guitar",
     "name": "Fender American Professional Classic Stratocaster 6 String Electric Guitar",
     "brand": "Fender",
-    "currentPrice": 198075,
-    "originalPrice": 198075,
+    "currentPrice": 214362,
+    "originalPrice": 214362,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-faded-sherwood-green-metallic-rosewood-fender-american-professional-classic-stratocaster-6-string-electric-guitar-1208034386_540x.jpg?v=1768419232&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-american-professional-classic-stratocaster-6-string-electric-guitar?variant=45146935492787",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-faded-lake-placid-blue-mapl-fender-american-professional-classic-stratocaster-6-string-electric-guitar-1208034380_540x.jpg?v=1768419308&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-american-professional-classic-stratocaster-6-string-electric-guitar?variant=45146935558323",
     "inStock": true,
     "priceHistory": [
       {
@@ -13719,6 +13811,10 @@
       {
         "date": "2026-11-22T05:46:22.394Z",
         "price": 198075
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 214362
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -14709,11 +14805,11 @@
     "id": "jackson-js11-dinky-electric-guitar",
     "name": "Jackson JS11 Dinky 6 String Electric Guitar",
     "brand": "Jackson",
-    "currentPrice": 19219,
-    "originalPrice": 19219,
+    "currentPrice": 21517,
+    "originalPrice": 21517,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/JAC-2910121576_540x.jpg?v=1773205139&width=1500",
-    "productUrl": "https://www.bajaao.com/products/jackson-js11-dinky-electric-guitar?variant=15119964611",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/JAC-2910121527_540x.jpg?v=1773205053&width=1500",
+    "productUrl": "https://www.bajaao.com/products/jackson-js11-dinky-electric-guitar?variant=15119964739",
     "inStock": true,
     "priceHistory": [
       {
@@ -14935,6 +15031,10 @@
       {
         "date": "2026-12-10T13:41:05.026Z",
         "price": 19219
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 21517
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -14943,11 +15043,11 @@
     "id": "newen-telecaster-6-string-electric-guitar",
     "name": "Newen Telecaster 6 String Electric Guitar",
     "brand": "Newen",
-    "currentPrice": 17638,
-    "originalPrice": 17638,
+    "currentPrice": 17637,
+    "originalPrice": 17637,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/newen-electric-guitars-black-newen-telecaster-6-string-electric-guitar-29031058178227_540x.jpg?v=1742035353&width=1500",
-    "productUrl": "https://www.bajaao.com/products/newen-telecaster-6-string-electric-guitar?variant=40010268016819",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/newen-electric-guitars-blue-newen-telecaster-6-string-electric-guitar-1184082007_540x.jpg?v=1768211899&width=1500",
+    "productUrl": "https://www.bajaao.com/products/newen-telecaster-6-string-electric-guitar?variant=40010268049587",
     "inStock": true,
     "priceHistory": [
       {
@@ -15013,6 +15113,10 @@
       {
         "date": "2026-12-09T10:21:53.113Z",
         "price": 17638
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 17637
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -15024,8 +15128,8 @@
     "currentPrice": 17337,
     "originalPrice": 17337,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/newen-electric-guitars-dark-wood-newen-stratocaster-6-string-electric-guitar-29030730039475_540x.jpg?v=1743432407&width=1500",
-    "productUrl": "https://www.bajaao.com/products/newen-stratocaster-6-string-electric-guitar?variant=40010069835955",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/newen-electric-guitars-red-wood-newen-stratocaster-6-string-electric-guitar-29030756352179_540x.jpg?v=1743432462&width=1500",
+    "productUrl": "https://www.bajaao.com/products/newen-stratocaster-6-string-electric-guitar?variant=40010069934259",
     "inStock": true,
     "priceHistory": [
       {
@@ -15311,11 +15415,11 @@
     "id": "kramer-focus-vt-211s-6-strings-electric-guitar",
     "name": "Kramer Focus VT-211S 6-Strings Electric Guitar",
     "brand": "Kramer",
-    "currentPrice": 13500,
-    "originalPrice": 13500,
+    "currentPrice": 14453,
+    "originalPrice": 14453,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/kramer-electric-guitars-purple-single-kramer-focus-vt-211s-6-strings-electric-guitar-18785300316321_540x.jpg?v=1686201525&width=1500",
-    "productUrl": "https://www.bajaao.com/products/kramer-focus-vt-211s-6-strings-electric-guitar?variant=35976767439009",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/KRM-KF21TECT1-BUN_540x.jpg?v=1796910794&width=1500",
+    "productUrl": "https://www.bajaao.com/products/kramer-focus-vt-211s-6-strings-electric-guitar?variant=37516371198131",
     "inStock": true,
     "priceHistory": [
       {
@@ -15565,6 +15669,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 13500
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 14453
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -15837,11 +15945,11 @@
     "id": "epiphone-les-paul-muse-6-strings-solid-body-electric-guitar",
     "name": "Epiphone Les Paul Muse 6-Strings Solid body Electric Guitar",
     "brand": "Epiphone",
-    "currentPrice": 57949,
-    "originalPrice": 57949,
+    "currentPrice": 63460,
+    "originalPrice": 63460,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/epiphone-electric-guitars-purple-passion-metallic-epiphone-les-paul-muse-6-strings-solid-body-electric-guitar-18832976314529_540x.jpg?v=1745661581&width=1500",
-    "productUrl": "https://www.bajaao.com/products/epiphone-les-paul-muse-6-strings-solid-body-electric-guitar?variant=36019628703905",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/epiphone-electric-guitars-pearl-white-metallic-epiphone-les-paul-muse-6-strings-solid-body-electric-guitar-18832976511137_540x.jpg?v=1745661596&width=1500",
+    "productUrl": "https://www.bajaao.com/products/epiphone-les-paul-muse-6-strings-solid-body-electric-guitar?variant=36019628736673",
     "inStock": true,
     "priceHistory": [
       {
@@ -16035,6 +16143,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 57949
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 63460
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -16582,8 +16694,8 @@
     "currentPrice": 80750,
     "originalPrice": 80750,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/epiphone-electric-guitars-royal-tan-epiphone-riviera-frequensator-tailpiece-royal-tan-6-string-electric-guitar-29118558863539_540x.jpg?v=1688419309&width=1500",
-    "productUrl": "https://www.bajaao.com/products/epiphone-riviera-frequensator-tailpiece-royal-tan-6-string-electric-guitar?variant=40069942804659",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/epiphone-electric-guitars-sparkling-burgundy-epiphone-riviera-frequensator-tailpiece-royal-tan-6-string-electric-guitar-29118586454195_540x.jpg?v=1688419298&width=1500",
+    "productUrl": "https://www.bajaao.com/products/epiphone-riviera-frequensator-tailpiece-royal-tan-6-string-electric-guitar?variant=40069942837427",
     "inStock": true,
     "priceHistory": [
       {
@@ -17024,8 +17136,8 @@
     "currentPrice": 47909,
     "originalPrice": 47909,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/guild-electric-guitars-sunset-orange-guild-newark-st-collection-6-string-electric-guitar-1049363198_540x.jpg?v=1769755282&width=1500",
-    "productUrl": "https://www.bajaao.com/products/guild-newark-st-collection-6-string-electric-guitar?variant=43684457676979",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/guild-electric-guitars-white-sage-guild-newark-st-collection-6-string-electric-guitar-1049364475_540x.jpg?v=1769755282&width=1500",
+    "productUrl": "https://www.bajaao.com/products/guild-newark-st-collection-6-string-electric-guitar?variant=43684457709747",
     "inStock": true,
     "priceHistory": [
       {
@@ -17296,8 +17408,8 @@
     "currentPrice": 37705,
     "originalPrice": 37705,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/mooer-electric-guitars-pearl-white-mooer-mmt100-6-string-electric-guitar-1159261242_540x.jpg?v=1769755509&width=1500",
-    "productUrl": "https://www.bajaao.com/products/mooer-mmt100-6-string-electric-guitar?variant=44642000699571",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/mooer-electric-guitars-pearl-black-mooer-mmt100-6-string-electric-guitar-1159261236_540x.jpg?v=1769755509&width=1500",
+    "productUrl": "https://www.bajaao.com/products/mooer-mmt100-6-string-electric-guitar?variant=44642000732339",
     "inStock": true,
     "priceHistory": [
       {
@@ -17311,11 +17423,11 @@
     "id": "mooer-mmt100-fr-6-string-electric-guitar",
     "name": "Mooer MMT100 FR 6 String Electric Guitar",
     "brand": "Mooer",
-    "currentPrice": 44939,
-    "originalPrice": 44939,
+    "currentPrice": 44900,
+    "originalPrice": 44900,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/mooer-electric-guitars-aurora-pink-mooer-mmt100-fr-6-string-electric-guitar-1159261227_540x.jpg?v=1768103141&width=1500",
-    "productUrl": "https://www.bajaao.com/products/mooer-mmt100-fr-6-string-electric-guitar?variant=44642013610163",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/mooer-electric-guitars-aurora-purple-mooer-mmt100-fr-6-string-electric-guitar-1159261216_540x.jpg?v=1768103021&width=1500",
+    "productUrl": "https://www.bajaao.com/products/mooer-mmt100-fr-6-string-electric-guitar?variant=44642013675699",
     "inStock": true,
     "priceHistory": [
       {
@@ -17361,6 +17473,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 44939
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 44900
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -17522,8 +17638,8 @@
     "currentPrice": 45418,
     "originalPrice": 45418,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sterling-by-music-man-electric-guitars-satin-pink-sterling-by-music-man-ax3fm-axis-flame-maple-top-electric-guitar-1104863167_540x.jpg?v=1768433311&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sterling-by-music-man-ax3fm-axis-flame-maple-top-electric-guitar?variant=44330704044211",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sterling-by-music-man-electric-guitars-trans-black-sterling-by-music-man-ax3fm-axis-flame-maple-top-electric-guitar-1172352205_540x.jpg?v=1768035128&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sterling-by-music-man-ax3fm-axis-flame-maple-top-electric-guitar?variant=44751082062003",
     "inStock": true,
     "priceHistory": [
       {
@@ -17714,8 +17830,8 @@
     "currentPrice": 66718,
     "originalPrice": 66718,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/d-angelico-electric-guitars-d-angelico-premier-atlantic-6-string-electric-guitar-33705664315571_540x.jpg?v=1697775335&width=1500",
-    "productUrl": "https://www.bajaao.com/products/dangelico-premier-atlantic-6-string-electric-guitar?variant=42743173218483",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/d-angelico-electric-guitars-d-angelico-premier-atlantic-6-string-electric-guitar-33705679061171_540x.jpg?v=1697775694&width=1500",
+    "productUrl": "https://www.bajaao.com/products/dangelico-premier-atlantic-6-string-electric-guitar?variant=42743173251251",
     "inStock": true,
     "priceHistory": [
       {
@@ -17740,8 +17856,8 @@
     "currentPrice": 66718,
     "originalPrice": 66718,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/d-angelico-electric-guitars-oxblood-d-angelico-premier-bedford-6-string-electric-guitar-33705792241843_540x.jpg?v=1697778396&width=1500",
-    "productUrl": "https://www.bajaao.com/products/dangelico-premier-bedford-6-string-electric-guitar?variant=42743342399667",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/d-angelico-electric-guitars-sky-blue-d-angelico-premier-bedford-6-string-electric-guitar-33705815441587_540x.jpg?v=1697779293&width=1500",
+    "productUrl": "https://www.bajaao.com/products/dangelico-premier-bedford-6-string-electric-guitar?variant=42743342465203",
     "inStock": true,
     "priceHistory": [
       {
@@ -17832,8 +17948,8 @@
     "currentPrice": 12073,
     "originalPrice": 12073,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/aria-electric-guitars-3-tone-sunburst-aria-stg-003-m-6-string-electric-guitar-33489976131763_540x.jpg?v=1695513457&width=1500",
-    "productUrl": "https://www.bajaao.com/products/aria-stg-003-m-6-string-electric-guitar-maple-fretboard?variant=39609093718195",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/aria-electric-guitars-white-aria-stg-003-m-6-string-electric-guitar-28386392670387_540x.jpg?v=1686706239&width=1500",
+    "productUrl": "https://www.bajaao.com/products/aria-stg-003-m-6-string-electric-guitar-maple-fretboard?variant=39609093783731",
     "inStock": true,
     "priceHistory": [
       {
@@ -17850,8 +17966,8 @@
     "currentPrice": 48240,
     "originalPrice": 48240,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-surf-green-metallic-sire-l3-hh-larry-carlton-6-string-electric-guitar-1098237496_540x.jpg?v=1768403647&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-l3-hh-larry-carlton-6-string-electric-guitar?variant=44267800264883",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-gold-top-sire-l3-hh-larry-carlton-6-string-electric-guitar-1098237511_540x.jpg?v=1768403681&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-l3-hh-larry-carlton-6-string-electric-guitar?variant=44267800330419",
     "inStock": true,
     "priceHistory": [
       {
@@ -17964,8 +18080,8 @@
     "currentPrice": 60800,
     "originalPrice": 60800,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-natural-satin-sire-larry-carlton-l5-6-string-electric-guitar-1098492852_540x.jpg?v=1769755194&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-l5-6-string-electric-guitar?variant=44269534249139",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SIR-L5BK_9da11555-01cd-4006-abd3-a8af29666ef7_540x.jpg?v=1795703654&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-l5-6-string-electric-guitar?variant=46552843157683",
     "inStock": true,
     "priceHistory": [
       {
@@ -17987,11 +18103,11 @@
     "id": "sire-larry-carlton-x5-6-string-electric-guitar",
     "name": "Sire Larry Carlton X5 6 String Electric Guitar",
     "brand": "Sire",
-    "currentPrice": 65652,
-    "originalPrice": 65652,
+    "currentPrice": 62190,
+    "originalPrice": 62190,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-transparent-black-satin-sire-larry-carlton-x5-6-string-electric-guitar-1098492879_540x.jpg?v=1768414481&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-x5-6-string-electric-guitar?variant=44269597851827",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-transparent-blue-satin-sire-larry-carlton-x5-6-string-electric-guitar-1098492880_540x.jpg?v=1768414329&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-x5-6-string-electric-guitar?variant=44269597884595",
     "inStock": true,
     "priceHistory": [
       {
@@ -18021,6 +18137,10 @@
       {
         "date": "2026-09-05T03:36:42.964Z",
         "price": 65652
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 62190
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -18485,11 +18605,11 @@
     "id": "jackson-js20-dkq-2pt-js-series-dinky-6-string-electric-guitar",
     "name": "Jackson JS20 DKQ 2PT JS Series Dinky 6 String Electric Guitar",
     "brand": "Jackson",
-    "currentPrice": 36094,
-    "originalPrice": 36094,
+    "currentPrice": 32484,
+    "originalPrice": 32484,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/jackson-electric-guitars-transparent-black-jackson-js20-dkq-2pt-js-series-dinky-6-string-electric-guitar-1183777851_540x.png?v=1773404738&width=1500",
-    "productUrl": "https://www.bajaao.com/products/jackson-js20-dkq-2pt-js-series-dinky-6-string-electric-guitar?variant=43887837348019",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/jackson-electric-guitars-transparent-blue-burst-jackson-js20-dkq-2pt-js-series-dinky-6-string-electric-guitar-1183777857_540x.png?v=1773404716&width=1500",
+    "productUrl": "https://www.bajaao.com/products/jackson-js20-dkq-2pt-js-series-dinky-6-string-electric-guitar?variant=44194121482419",
     "inStock": true,
     "priceHistory": [
       {
@@ -18503,6 +18623,10 @@
       {
         "date": "2026-12-09T10:21:53.113Z",
         "price": 36094
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 32484
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -18701,11 +18825,11 @@
     "id": "jackson-js-series-kelly-js32t-6-string-electric-guitar",
     "name": "Jackson JS Series Kelly JS32T 6 String Electric Guitar",
     "brand": "Jackson",
-    "currentPrice": 47515,
-    "originalPrice": 47515,
+    "currentPrice": 51680,
+    "originalPrice": 51680,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/jackson-electric-guitars-satin-black-jackson-js-series-kelly-js32t-6-string-electric-guitar-1183787817_540x.png?v=1769755105&width=1500",
-    "productUrl": "https://www.bajaao.com/products/jackson-js-series-kelly-js32t-6-string-electric-guitar?variant=41692048457907",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/jackson-electric-guitars-viola-burst-jackson-js-series-kelly-js32t-6-string-electric-guitar-1183787811_540x.png?v=1769755105&width=1500",
+    "productUrl": "https://www.bajaao.com/products/jackson-js-series-kelly-js32t-6-string-electric-guitar?variant=41692048982195",
     "inStock": true,
     "priceHistory": [
       {
@@ -18747,6 +18871,10 @@
       {
         "date": "2026-11-21T06:12:10.195Z",
         "price": 47515
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 51680
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -18936,8 +19064,8 @@
     "currentPrice": 79000,
     "originalPrice": 79000,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/schecter-electric-guitars-atomic-green-schecter-nick-johnston-traditional-hss-6-string-electric-guitar-29983690817715_540x.jpg?v=1743240769&width=1500",
-    "productUrl": "https://www.bajaao.com/products/schecter-nick-johnston-traditional-hss-electric-guitar?variant=41580662751411",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/schecter-electric-guitars-atomic-frost-schecter-nick-johnston-traditional-hss-6-string-electric-guitar-31315004915891_540x.jpg?v=1736336928&width=1500",
+    "productUrl": "https://www.bajaao.com/products/schecter-nick-johnston-traditional-hss-electric-guitar?variant=41580731007155",
     "inStock": true,
     "priceHistory": [
       {
@@ -19083,11 +19211,11 @@
     "id": "schecter-reaper-6-fr-s-6-string-electric-guitar",
     "name": "Schecter Reaper-6 FR S 6 String Electric Guitar",
     "brand": "Schecter",
-    "currentPrice": 145903,
-    "originalPrice": 145903,
+    "currentPrice": 129900,
+    "originalPrice": 129900,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/schecter-electric-guitars-satin-charcoal-burst-schecter-reaper-6-fr-s-6-string-electric-guitar-1181693419_540x.jpg?v=1769755290&width=1500",
-    "productUrl": "https://www.bajaao.com/products/schecter-reaper-6-fr-s-6-string-electric-guitar?variant=42873677316275",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/schecter-electric-guitars-satin-sky-burst-schecter-reaper-6-fr-s-6-string-electric-guitar-1181693401_540x.jpg?v=1769755290&width=1500",
+    "productUrl": "https://www.bajaao.com/products/schecter-reaper-6-fr-s-6-string-electric-guitar?variant=42873677349043",
     "inStock": true,
     "priceHistory": [
       {
@@ -19121,6 +19249,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 145903
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 129900
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -19321,11 +19453,11 @@
     "id": "sire-larry-carlton-t3-6-string-electric-guitar",
     "name": "Sire Larry Carlton T3 6 String Electric Guitar",
     "brand": "Sire",
-    "currentPrice": 43472,
-    "originalPrice": 43472,
+    "currentPrice": 42775,
+    "originalPrice": 42775,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-tobacco-sunburst-sire-larry-carlton-t3-6-string-electric-guitar-32643522592947_540x.jpg?v=1686867336&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-t3-6-string-electric-guitar?variant=42303195054259",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-vintage-white-sire-larry-carlton-t3-6-string-electric-guitar-33489721524403_540x.jpg?v=1695502131&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-t3-6-string-electric-guitar?variant=42320114057395",
     "inStock": true,
     "priceHistory": [
       {
@@ -19475,6 +19607,10 @@
       {
         "date": "2026-12-11T14:11:11.933Z",
         "price": 43472
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 42775
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -19567,11 +19703,11 @@
     "id": "sire-larry-carlton-s3-6-string-electric-guitar",
     "name": "Sire Larry Carlton S3 6 String Electric Guitar",
     "brand": "Sire",
-    "currentPrice": 45000,
-    "originalPrice": 45000,
+    "currentPrice": 47760,
+    "originalPrice": 47760,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-tobacco-sunburst-sire-larry-carlton-s3-6-string-electric-guitar-32643493789875_540x.jpg?v=1769755617&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-s3-6-string-electric-guitar?variant=42303191548083",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-antique-white-sire-larry-carlton-s3-6-string-electric-guitar-1214595383_540x.jpg?v=1769755617&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-s3-6-string-electric-guitar?variant=45208221483187",
     "inStock": true,
     "priceHistory": [
       {
@@ -19697,6 +19833,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 45000
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 47760
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -20372,8 +20512,8 @@
     "currentPrice": 62842,
     "originalPrice": 62842,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-black-satin-sire-larry-carlton-y5-6-string-electric-guitar-1215915718_540x.jpg?v=1768031141&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-y5-6-string-electric-guitar?variant=45212690251955",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-red-sparkle-sire-larry-carlton-y5-6-string-electric-guitar-1215915711_540x.jpg?v=1768032821&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-y5-6-string-electric-guitar?variant=45212690284723",
     "inStock": true,
     "priceHistory": [
       {
@@ -20402,8 +20542,8 @@
     "currentPrice": 47928,
     "originalPrice": 47928,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-3-tone-sunburst-sire-larry-carlton-t3-new-gen-6-string-electric-guitar-1215902288_540x.jpg?v=1768030961&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-t3-new-gen-6-string-electric-guitar?variant=45212599582899",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-butterscotch-sire-larry-carlton-t3-new-gen-6-string-electric-guitar-1215902281_540x.jpg?v=1768031828&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-t3-new-gen-6-string-electric-guitar?variant=45212599615667",
     "inStock": true,
     "priceHistory": [
       {
@@ -21137,11 +21277,11 @@
     "id": "fender-squier-debut-telecaster-electric-guitar-pro-bundle",
     "name": "Fender Squier Debut Telecaster Electric Guitar with Amplifier, Gigbag, Tuner, Strap, Picks, Cable, Polishing Cloth & Ebook",
     "brand": "Fender",
-    "currentPrice": 22890,
-    "originalPrice": 22890,
+    "currentPrice": 22656,
+    "originalPrice": 22656,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-2-tone-sunburst-fender-squier-debut-telecaster-electric-guitar-with-amplifier-gigbag-tuner-strap-picks-cable-polishing-cloth-ebook-1176056401_540x.jpg?v=1769755139&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-telecaster-electric-guitar-pro-bundle?variant=44364867535027",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-black-fender-squier-debut-telecaster-electric-guitar-with-amplifier-gigbag-tuner-strap-picks-cable-polishing-cloth-ebook-1176056394_540x.jpg?v=1769755139&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-telecaster-electric-guitar-pro-bundle?variant=44364867567795",
     "inStock": true,
     "priceHistory": [
       {
@@ -21207,6 +21347,10 @@
       {
         "date": "2026-12-12T14:06:09.424Z",
         "price": 22890
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 22656
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21215,11 +21359,11 @@
     "id": "fender-squier-debut-stratocaster-electric-guitar-pro-bundle",
     "name": "Fender Squier Debut Stratocaster Electric Guitar with Amplifier, Gigbag, Tuner, Strap, Picks, Cable, Polishing Cloth & Ebook",
     "brand": "Fender",
-    "currentPrice": 22890,
-    "originalPrice": 22890,
+    "currentPrice": 21155,
+    "originalPrice": 21155,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-2-tone-sunburst-fender-squier-debut-stratocaster-electric-guitar-with-amplifier-gigbag-tuner-strap-picks-cable-polishing-cloth-ebook-1170297929_540x.jpg?v=1768289754&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-stratocaster-electric-guitar-pro-bundle?variant=44364862128307",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-black-fender-squier-debut-stratocaster-electric-guitar-with-amplifier-gigbag-tuner-strap-picks-cable-polishing-cloth-ebook-1112167888_540x.jpg?v=1768469021&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-stratocaster-electric-guitar-pro-bundle?variant=44364862161075",
     "inStock": true,
     "priceHistory": [
       {
@@ -21285,6 +21429,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 22890
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 21155
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21293,8 +21441,8 @@
     "id": "ibanez-grx40-standard-electric-guitar-bundle",
     "name": "Ibanez GRX40 Standard Electric Guitar Bundle",
     "brand": "Ibanez",
-    "currentPrice": 26590,
-    "originalPrice": 26590,
+    "currentPrice": 25793,
+    "originalPrice": 25793,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-bundles-black-night-ibanez-grx40-standard-electric-guitar-bundle-30274912911539_540x.jpg?v=1686786168&width=1500",
     "productUrl": "https://www.bajaao.com/products/ibanez-grx40-standard-electric-guitar-bundle?variant=12689495261256",
@@ -21335,6 +21483,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 26590
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 25793
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21343,8 +21495,8 @@
     "id": "ibanez-grg121dx-rg-gio-series-electric-guitar-bundle",
     "name": "Ibanez GRG121DX RG Gio Series Electric Guitar with Gigbag, Tuner, Strap, Picks, Polishing Cloth, Cable & E-Book",
     "brand": "Ibanez",
-    "currentPrice": 34674,
-    "originalPrice": 34674,
+    "currentPrice": 32168,
+    "originalPrice": 32168,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-bundles-walnut-flat-ibanez-grg121dx-rg-gio-series-electric-guitar-with-gigbag-tuner-strap-picks-polishing-cloth-cable-e-book-34629724995763_540x.jpg?v=1711791939&width=1500",
     "productUrl": "https://www.bajaao.com/products/ibanez-grg121dx-rg-gio-series-electric-guitar-bundle?variant=43242928046259",
@@ -21369,6 +21521,10 @@
       {
         "date": "2026-10-25T03:49:56.374Z",
         "price": 34674
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 32168
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21541,11 +21697,11 @@
     "id": "cort-kx100-electric-guitar-bundle",
     "name": "Cort KX100 Electric Guitar With Gigbag, Polishing Cloth, Strap, Picks, Cable & Ebook",
     "brand": "Cort",
-    "currentPrice": 25104,
-    "originalPrice": 25104,
+    "currentPrice": 27356,
+    "originalPrice": 27356,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-bundles-black-metallic-cort-kx100-electric-guitar-with-gigbag-polishing-cloth-strap-picks-cable-ebook-33264509386931_540x.jpg?v=1689967485&width=1500",
-    "productUrl": "https://www.bajaao.com/products/cort-kx100-electric-guitar-bundle?variant=37567150424243",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-bundles-metallic-ash-cort-kx100-electric-guitar-with-gigbag-polishing-cloth-strap-picks-cable-ebook-33264509354163_540x.jpg?v=1689967653&width=1500",
+    "productUrl": "https://www.bajaao.com/products/cort-kx100-electric-guitar-bundle?variant=37567150457011",
     "inStock": true,
     "priceHistory": [
       {
@@ -21567,6 +21723,10 @@
       {
         "date": "2026-12-13T12:21:23.510Z",
         "price": 25104
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 27356
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21575,11 +21735,11 @@
     "id": "fender-squier-sonic-stratocaster-electric-guitar-bundle",
     "name": "Fender Squier Sonic Stratocaster Electric Guitar Bundle With Gigbag, Polishing Cloth, Picks, Strap, Tuner & Ebook",
     "brand": "Fender",
-    "currentPrice": 21840,
-    "originalPrice": 21840,
+    "currentPrice": 22797,
+    "originalPrice": 22797,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-fender-squier-sonic-stratocaster-electric-guitar-bundle-with-gigbag-polishing-cloth-picks-strap-tuner-ebook-33562639106227_540x.jpg?v=1694840182&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar-bundle?variant=17604830275",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-fender-squier-sonic-stratocaster-electric-guitar-bundle-with-gigbag-polishing-cloth-picks-strap-tuner-ebook-33562639171763_540x.jpg?v=1694840182&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar-bundle?variant=40997449859251",
     "inStock": true,
     "priceHistory": [
       {
@@ -21741,6 +21901,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 21840
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 22797
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21749,8 +21913,8 @@
     "id": "fender-squier-sonic-telecaster-electric-guitar-bundle",
     "name": "Fender Squier Sonic Telecaster Electric Guitar With Gigbag, Polishing Cloth, Picks, Strap, Tuner & Ebook",
     "brand": "Fender",
-    "currentPrice": 26312,
-    "originalPrice": 26312,
+    "currentPrice": 22968,
+    "originalPrice": 22968,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-butterscotch-blonde-maple-fender-squier-sonic-telecaster-electric-guitar-with-gigbag-polishing-cloth-picks-strap-tuner-ebook-1176056335_540x.jpg?v=1768999122&width=1500",
     "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-telecaster-electric-guitar-bundle?variant=42681349308595",
@@ -21787,6 +21951,10 @@
       {
         "date": "2026-12-09T10:21:53.113Z",
         "price": 26312
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 22968
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21795,8 +21963,8 @@
     "id": "ibanez-grx40-rg-gio-series-maple-neck-6-string-electric-guitar-bundle",
     "name": "Ibanez GRX40 RG Gio Series Maple Neck 6 String Electric Guitar with Gigbag, Strap, Pick, Cable, Cloth and Tuner, Ebook",
     "brand": "Ibanez",
-    "currentPrice": 25485,
-    "originalPrice": 25485,
+    "currentPrice": 22948,
+    "originalPrice": 22948,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-bundles-metallic-light-green-ibanez-grx40-rg-gio-series-maple-neck-6-string-electric-guitar-with-gigbag-strap-pick-cable-cloth-and-tuner-ebook-1052946891_540x.jpg?v=1768470139&width=1500",
     "productUrl": "https://www.bajaao.com/products/ibanez-grx40-rg-gio-series-maple-neck-6-string-electric-guitar-bundle?variant=43646015373491",
@@ -21833,6 +22001,10 @@
       {
         "date": "2026-11-12T06:23:34.599Z",
         "price": 25485
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 22948
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21841,11 +22013,11 @@
     "id": "fender-squier-debut-telecaster-electric-guitar-bundle",
     "name": "Fender Squier Debut Telecaster Electric Guitar With Gigbag, Polishing Cloth, Picks, Strap, Tuner & Ebook",
     "brand": "Fender",
-    "currentPrice": 19485,
-    "originalPrice": 19485,
+    "currentPrice": 19216,
+    "originalPrice": 19216,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-2-tone-sunburst-fender-squier-debut-telecaster-electric-guitar-with-gigbag-polishing-cloth-picks-strap-tuner-ebook-1062464529_540x.jpg?v=1769755236&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-telecaster-electric-guitar-bundle?variant=43888575938739",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-black-fender-squier-debut-telecaster-electric-guitar-with-gigbag-polishing-cloth-picks-strap-tuner-ebook-1062464544_540x.jpg?v=1769755236&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-debut-telecaster-electric-guitar-bundle?variant=43888575971507",
     "inStock": true,
     "priceHistory": [
       {
@@ -21867,6 +22039,10 @@
       {
         "date": "2026-10-25T03:49:56.374Z",
         "price": 19485
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 19216
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21953,16 +22129,20 @@
     "id": "vault-st1rw-strat-style-electric-guitar-basic-bundle",
     "name": "Vault ST1 Premium Electric Guitar with Gigbag, Amplifier, Tuner, Cable, Polishing Cloth & Ebook",
     "brand": "Vault",
-    "currentPrice": 13240,
-    "originalPrice": 13240,
+    "currentPrice": 13512,
+    "originalPrice": 13512,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/vault-electric-guitars-bundles-metallic-blue-indian-laurel-vault-st1-premium-electric-guitar-with-gigbag-amplifier-tuner-cable-polishing-cloth-ebook-30247813447859_540x.jpg?v=1686368193&width=1500",
-    "productUrl": "https://www.bajaao.com/products/vault-st1rw-strat-style-electric-guitar-basic-bundle?variant=12711705804872",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/vault-electric-guitars-bundles-black-indian-laurel-vault-st1-premium-electric-guitar-with-gigbag-amplifier-tuner-cable-polishing-cloth-ebook-30236786196659_540x.jpg?v=1686623793&width=1500",
+    "productUrl": "https://www.bajaao.com/products/vault-st1rw-strat-style-electric-guitar-basic-bundle?variant=12667010383944",
     "inStock": true,
     "priceHistory": [
       {
         "date": "2026-02-28T12:01:52.394Z",
         "price": 13240
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 13512
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21971,8 +22151,8 @@
     "id": "ibanez-grg170dxl-lefty-electric-guitar-standard-bundle",
     "name": "Ibanez GRG170DXL Standard Electric Guitar Bundle - Left handed",
     "brand": "Ibanez",
-    "currentPrice": 42212,
-    "originalPrice": 42212,
+    "currentPrice": 45974,
+    "originalPrice": 45974,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-bundles-black-with-laney-lx10-ibanez-grg170dxl-standard-electric-guitar-bundle-left-handed-30277853741235_540x.jpg?v=1686743859&width=1500",
     "productUrl": "https://www.bajaao.com/products/ibanez-grg170dxl-lefty-electric-guitar-standard-bundle?variant=6168796803",
@@ -21985,6 +22165,10 @@
       {
         "date": "2026-12-12T14:06:09.424Z",
         "price": 42212
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 45974
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -21993,11 +22177,11 @@
     "id": "cort-cr100-les-paul-style-electric-guitar-standard-bundle",
     "name": "Cort CR100 Les Paul Style Standard Electric Guitar Bundle",
     "brand": "Cort",
-    "currentPrice": 34390,
-    "originalPrice": 34390,
+    "currentPrice": 35623,
+    "originalPrice": 35623,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-bundles-cherry-red-sunburst-with-laney-lx10-cort-cr100-les-paul-style-standard-electric-guitar-bundle-1141358706_540x.jpg?v=1768185760&width=1500",
-    "productUrl": "https://www.bajaao.com/products/cort-cr100-les-paul-style-electric-guitar-standard-bundle?variant=17554515843",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-bundles-cherry-red-sunburst-with-fender-frontman-10g-cort-cr100-les-paul-style-standard-electric-guitar-bundle-1141358707_540x.jpg?v=1768185772&width=1500",
+    "productUrl": "https://www.bajaao.com/products/cort-cr100-les-paul-style-electric-guitar-standard-bundle?variant=43433005326",
     "inStock": true,
     "priceHistory": [
       {
@@ -22007,6 +22191,10 @@
       {
         "date": "2026-12-12T14:06:09.424Z",
         "price": 34390
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 35623
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -22015,8 +22203,8 @@
     "id": "cort-cr100-les-paul-style-electric-guitar-standard-guitar-bundle",
     "name": "Cort CR100 Les Paul Style Electric Guitar Standard Guitar Bundle with Amplifier, Tuner, Cable and Polishing Cloth",
     "brand": "Cort",
-    "currentPrice": 34390,
-    "originalPrice": 34390,
+    "currentPrice": 35077,
+    "originalPrice": 35077,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-bundles-black-with-laney-lx10-cort-cr100-les-paul-style-electric-guitar-standard-guitar-bundle-with-amplifier-tuner-cable-and-polishing-cloth-1141358702_540x.jpg?v=1768185701&width=1500",
     "productUrl": "https://www.bajaao.com/products/cort-cr100-les-paul-style-electric-guitar-standard-guitar-bundle?variant=6656857027",
@@ -22029,6 +22217,10 @@
       {
         "date": "2026-12-12T14:06:09.424Z",
         "price": 34390
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 35077
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -22091,8 +22283,8 @@
     "id": "jackson-js12-dinky-electric-guitar-bundle",
     "name": "Jackson JS12 Dinky Electric Guitar Bundle with Gigbag, Cable, Picks, Strap, Cloth & Ebook",
     "brand": "Jackson",
-    "currentPrice": 31015,
-    "originalPrice": 31015,
+    "currentPrice": 29342,
+    "originalPrice": 29342,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/jackson-electric-guitars-bundles-gloss-black-jackson-js12-dinky-electric-guitar-bundle-with-gigbag-cable-picks-strap-cloth-ebook-30469997494451_540x.jpg?v=1687016390&width=1500",
     "productUrl": "https://www.bajaao.com/products/jackson-js12-dinky-electric-guitar-bundle?variant=37566390534323",
@@ -22121,6 +22313,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 31015
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 29342
       }
     ],
     "firstSeen": "2026-02-28T11:55:27.007Z"
@@ -22255,8 +22451,8 @@
     "id": "prs-se-custom-24-08-6-string-electric-guitar-with-gigbag-1",
     "name": "PRS SE Custom 24-08 Electric Guitar with Gigbag",
     "brand": "PRS",
-    "currentPrice": 94500,
-    "originalPrice": 94500,
+    "currentPrice": 99750,
+    "originalPrice": 99750,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/PRS-C84FXRXN1CG_540x.jpg?v=1792752023&width=1500",
     "productUrl": "https://www.bajaao.com/products/prs-se-custom-24-08-6-string-electric-guitar-with-gigbag-1?variant=45107354828979",
@@ -22273,6 +22469,10 @@
       {
         "date": "2026-09-18T03:52:00.899Z",
         "price": 94500
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 99750
       }
     ],
     "firstSeen": "2026-03-01T02:41:14.967Z"
@@ -24612,8 +24812,8 @@
     "currentPrice": 162077,
     "originalPrice": 162077,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SRB-BODENESSENTIALBK_540x.jpg?v=1775805815&width=1500",
-    "productUrl": "https://www.bajaao.com/products/strandberg-boden-essential-6-string-electric-guitar?variant=43620920230067",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SRB-BODENESSENTIALFD_540x.jpg?v=1775805815&width=1500",
+    "productUrl": "https://www.bajaao.com/products/strandberg-boden-essential-6-string-electric-guitar?variant=45417021440179",
     "inStock": true,
     "priceHistory": [
       {
@@ -25906,8 +26106,8 @@
     "currentPrice": 14368,
     "originalPrice": 14368,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/openbox_ph_1796729821413_gvfmvf_540x.jpg?v=1796735372&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar-open-box-6?variant=46689098498227",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/openbox_ph_1796729569375_40ikbx_540x.jpg?v=1796735384&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-sonic-stratocaster-electric-guitar-open-box-6?variant=46689099153587",
     "inStock": true,
     "priceHistory": [
       {
@@ -26156,8 +26356,8 @@
     "currentPrice": 19731,
     "originalPrice": 19731,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/mooer-electric-guitars-black-mooer-msc10-pro-6-string-electric-guitar-1159261249_540x.jpg?v=1768103309&width=1500",
-    "productUrl": "https://www.bajaao.com/products/mooer-msc10-pro-6-string-electric-guitar?variant=44641967931571",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/mooer-electric-guitars-surf-green-mooer-msc10-pro-6-string-electric-guitar-1159261247_540x.jpg?v=1768103228&width=1500",
+    "productUrl": "https://www.bajaao.com/products/mooer-msc10-pro-6-string-electric-guitar?variant=44641967964339",
     "inStock": true,
     "priceHistory": [
       {
@@ -26556,8 +26756,8 @@
     "currentPrice": 190950,
     "originalPrice": 190950,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-faded-sherwood-green-metallic-rosewood-fender-american-professional-classic-stratocaster-6-string-electric-guitar-1211364171_540x.jpg?v=1768016528&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-american-professional-classic-stratocaster-6-string-electric-guitar-1?variant=45179338031283",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/FEN-AMERICANPRCLST0114940322_540x.jpg?v=1779168081&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-american-professional-classic-stratocaster-6-string-electric-guitar-1?variant=45520883482803",
     "inStock": true,
     "priceHistory": [
       {
@@ -26858,8 +27058,8 @@
     "currentPrice": 29999,
     "originalPrice": 29999,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/VAU-ARTISANRGBK_540x.jpg?v=1778051282&width=1500",
-    "productUrl": "https://www.bajaao.com/products/vault-artisan-rg-premium-electric-guitar-with-dual-alnico-v-humbuckers-and-roasted-maple-neck?variant=45492163739827",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/VAU-ARTISANRGRD_540x.jpg?v=1778051880&width=1500",
+    "productUrl": "https://www.bajaao.com/products/vault-artisan-rg-premium-electric-guitar-with-dual-alnico-v-humbuckers-and-roasted-maple-neck?variant=45492164100275",
     "inStock": true,
     "priceHistory": [
       {
@@ -27494,8 +27694,8 @@
     "currentPrice": 33516,
     "originalPrice": 33516,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/IBA-AEWC16QATEH_540x.jpg?v=1778327073&width=1500",
-    "productUrl": "https://www.bajaao.com/products/ibanez-aewc16qa-aew-6-string-electro-acoustic-guitar?variant=45498570047667",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/IBA-AEWC16QATKH_540x.jpg?v=1778327110&width=1500",
+    "productUrl": "https://www.bajaao.com/products/ibanez-aewc16qa-aew-6-string-electro-acoustic-guitar?variant=45498570080435",
     "inStock": true,
     "priceHistory": [
       {
@@ -30337,8 +30537,8 @@
     "id": "cort-cr200-les-paul-style-electric-guitar-bundle",
     "name": "Cort CR200 Les Paul Style Electric Guitar with Gigbag, Strap, Pick, Cable, Cloth and Tuner, Ebook",
     "brand": "Cort",
-    "currentPrice": 46552,
-    "originalPrice": 46552,
+    "currentPrice": 45016,
+    "originalPrice": 45016,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-bundles-gold-top-cort-cr200-les-paul-style-electric-guitar-with-gigbag-strap-pick-cable-cloth-and-tuner-ebook-1049211642_540x.jpg?v=1768469501&width=1500",
     "productUrl": "https://www.bajaao.com/products/cort-cr200-les-paul-style-electric-guitar-bundle?variant=43639050895539",
@@ -30363,6 +30563,10 @@
       {
         "date": "2026-12-05T06:44:26.955Z",
         "price": 46552
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 45016
       }
     ],
     "firstSeen": "2026-09-24T03:50:11.280Z"
@@ -30371,11 +30575,11 @@
     "id": "fender-squier-affinity-series-stratocaster-electric-guitar-bundle",
     "name": "Fender Squier Affinity Series Stratocaster Electric Guitar with Gigbag, Strap, Pick, Cable, Cloth and Tuner, Ebook",
     "brand": "Fender",
-    "currentPrice": 33316,
-    "originalPrice": 33316,
+    "currentPrice": 27718,
+    "originalPrice": 27718,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-3-color-sunburst-indian-laurel-fender-squier-affinity-series-stratocaster-electric-guitar-with-gigbag-strap-pick-cable-cloth-and-tuner-ebook-1052181357_540x.jpg?v=1768465792&width=1500",
-    "productUrl": "https://www.bajaao.com/products/fender-squier-affinity-series-stratocaster-electric-guitar-bundle?variant=43639080321203",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/fender-electric-guitars-bundles-lake-placid-blue-maple-fender-squier-affinity-series-stratocaster-electric-guitar-with-gigbag-strap-pick-cable-cloth-and-tuner-ebook-1052181035_540x.jpg?v=1768006519&width=1500",
+    "productUrl": "https://www.bajaao.com/products/fender-squier-affinity-series-stratocaster-electric-guitar-bundle?variant=43639080353971",
     "inStock": true,
     "priceHistory": [
       {
@@ -30405,6 +30609,10 @@
       {
         "date": "2026-10-25T03:49:56.374Z",
         "price": 33316
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 27718
       }
     ],
     "firstSeen": "2026-09-24T03:50:11.280Z"
@@ -30478,8 +30686,8 @@
     "currentPrice": 194750,
     "originalPrice": 194750,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SRB-BODENESSEN6TREMOLODUN_540x.jpg?v=1790259210&width=1500",
-    "productUrl": "https://www.bajaao.com/products/strandberg-boden-essential-6-tremolo-6-string-electric-guitar?variant=46082998567091",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SRB-BODENESSEN6TREMOLOWBL_540x.jpg?v=1790260076&width=1500",
+    "productUrl": "https://www.bajaao.com/products/strandberg-boden-essential-6-tremolo-6-string-electric-guitar?variant=46082998599859",
     "inStock": true,
     "priceHistory": [
       {
@@ -30554,8 +30762,8 @@
     "currentPrice": 24480,
     "originalPrice": 24480,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/KRM-KSTMFRHSSJREBF1_540x.jpg?v=1788778779&width=1500",
-    "productUrl": "https://www.bajaao.com/products/kramer-striker-hss-6-string-electric-guitar?variant=42636169609395",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/KRM-KSTMFRHSSEBBF1_540x.jpg?v=1788778539&width=1500",
+    "productUrl": "https://www.bajaao.com/products/kramer-striker-hss-6-string-electric-guitar?variant=42636169576627",
     "inStock": true,
     "priceHistory": [
       {
@@ -30686,8 +30894,8 @@
     "currentPrice": 139006,
     "originalPrice": 139006,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SCT-NJTRAD10THHSS11541_540x.jpg?v=1790677702&width=1500",
-    "productUrl": "https://www.bajaao.com/products/nick-johnston-traditional-hss-10th-anniversary-6-string-electric-guitar?variant=46123668603059",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SCT-NJTRAD10THHSS1155_540x.jpg?v=1790679102&width=1500",
+    "productUrl": "https://www.bajaao.com/products/nick-johnston-traditional-hss-10th-anniversary-6-string-electric-guitar?variant=46123791384755",
     "inStock": true,
     "priceHistory": [
       {
@@ -31213,11 +31421,11 @@
     "id": "sire-s5-larry-carlton-6-string-electric-guitar",
     "name": "Sire S5 Larry Carlton 6 String Electric Guitar",
     "brand": "Sire",
-    "currentPrice": 46622,
-    "originalPrice": 46622,
+    "currentPrice": 55301,
+    "originalPrice": 55301,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-surf-green-metallic-sire-s5-larry-carlton-6-string-electric-guitar-1098237679_540x.jpg?v=1768403730&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-s5-larry-carlton-6-string-electric-guitar?variant=44267812847795",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/sire-electric-guitars-olympic-white-sire-s5-larry-carlton-6-string-electric-guitar-1098237693_540x.jpg?v=1768403751&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-s5-larry-carlton-6-string-electric-guitar?variant=44267812946099",
     "inStock": true,
     "priceHistory": [
       {
@@ -31239,6 +31447,10 @@
       {
         "date": "2026-11-16T05:31:17.419Z",
         "price": 46622
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 55301
       }
     ],
     "firstSeen": "2026-11-03T05:52:47.598Z"
@@ -31298,8 +31510,8 @@
     "currentPrice": 20805,
     "originalPrice": 20805,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/JET-JS300SFG1_540x.jpg?v=1793946730&width=1500",
-    "productUrl": "https://www.bajaao.com/products/jet-js-300-6-string-electric-guitar-1?variant=46394535477427",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/JET-JS300GD_540x.jpg?v=1793954122&width=1500",
+    "productUrl": "https://www.bajaao.com/products/jet-js-300-6-string-electric-guitar-1?variant=46395302641843",
     "inStock": true,
     "priceHistory": [
       {
@@ -31514,8 +31726,8 @@
     "currentPrice": 28424,
     "originalPrice": 28424,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SIR-LCX1BKS1_540x.jpg?v=1795692734&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-x1-6-string-electric-guitar?variant=46552562073779",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SIR-LCX1WHS1_540x.jpg?v=1795692734&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-x1-6-string-electric-guitar?variant=46552562172083",
     "inStock": true,
     "priceHistory": [
       {
@@ -31622,8 +31834,8 @@
     "currentPrice": 72960,
     "originalPrice": 72960,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SIR-S7FMNEWGENTBLM1_540x.jpg?v=1795683310&width=1500",
-    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-s7-fm-new-gen-6-string-electric-guitar?variant=46551727800499",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/SIR-S7FMNEWGENNTR1_540x.jpg?v=1795683310&width=1500",
+    "productUrl": "https://www.bajaao.com/products/sire-larry-carlton-s7-fm-new-gen-6-string-electric-guitar?variant=46551727833267",
     "inStock": true,
     "priceHistory": [
       {
@@ -31676,8 +31888,8 @@
     "currentPrice": 65356,
     "originalPrice": 65356,
     "discountPercent": 0,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-semi-gloss-lava-cort-space-g6tr-g-series-headless-electric-guitar-with-bag-1220826246_540x.jpg?v=1770962648&width=1500",
-    "productUrl": "https://www.bajaao.com/products/cort-space-g6tr-g-series-headless-electric-guitar-with-bag?variant=45272629018803",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/cort-electric-guitars-semi-gloss-lagoon-cort-space-g6tr-g-series-headless-electric-guitar-with-bag-1220826235_540x.jpg?v=1770962514&width=1500",
+    "productUrl": "https://www.bajaao.com/products/cort-space-g6tr-g-series-headless-electric-guitar-with-bag?variant=45272629051571",
     "inStock": true,
     "priceHistory": [
       {
@@ -31825,8 +32037,8 @@
     "id": "ibanez-grx40-electric-guitar-standard-guitar-bundle",
     "name": "Ibanez GRX40 Electric Guitar Bundle Standard",
     "brand": "Ibanez",
-    "currentPrice": 32492,
-    "originalPrice": 32492,
+    "currentPrice": 29576,
+    "originalPrice": 29576,
     "discountPercent": 0,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/ibanez-electric-guitars-bundles-ibanez-grx40-electric-guitar-bundle-standard-30275035889843_540x.jpg?v=1686785089&width=1500",
     "productUrl": "https://www.bajaao.com/products/ibanez-grx40-electric-guitar-standard-guitar-bundle",
@@ -31843,6 +32055,10 @@
       {
         "date": "2026-12-14T13:06:31.851Z",
         "price": 32492
+      },
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 29576
       }
     ],
     "firstSeen": "2026-12-12T14:06:09.424Z"
@@ -31936,5 +32152,95 @@
       }
     ],
     "firstSeen": "2026-12-14T13:06:31.851Z"
+  },
+  {
+    "id": "schecter-c-1-apocalypse-6-string-electric-guitar",
+    "name": "Schecter C-1 Apocalypse 6 String Electric Guitar",
+    "brand": "Schecter",
+    "currentPrice": 139863,
+    "originalPrice": 139863,
+    "discountPercent": 0,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/schecter-electric-guitars-red-reign-schecter-c-1-apocalypse-6-string-electric-guitar-33908930805939_540x.jpg?v=1701871594&width=1500",
+    "productUrl": "https://www.bajaao.com/products/schecter-c-1-apocalypse-6-string-electric-guitar?variant=42877095084211",
+    "inStock": true,
+    "priceHistory": [
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 139863
+      }
+    ],
+    "firstSeen": "2026-12-15T18:56:44.428Z"
+  },
+  {
+    "id": "schecter-c-1-fr-s-apocalypse-6-string-electric-guitar",
+    "name": "Schecter C-1 FR-S Apocalypse 6 String Electric Guitar",
+    "brand": "Schecter",
+    "currentPrice": 158171,
+    "originalPrice": 158171,
+    "discountPercent": 0,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/schecter-electric-guitars-red-reign-schecter-c-1-fr-s-apocalypse-6-string-electric-guitar-33910726885555_540x.jpg?v=1701928294&width=1500",
+    "productUrl": "https://www.bajaao.com/products/schecter-c-1-fr-s-apocalypse-6-string-electric-guitar?variant=42878314971315",
+    "inStock": true,
+    "priceHistory": [
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 158171
+      }
+    ],
+    "firstSeen": "2026-12-15T18:56:44.428Z"
+  },
+  {
+    "id": "schecter-hellraiser-c1-fr-electric-guitar",
+    "name": "Schecter Hellraiser C1 FR Electric Guitar",
+    "brand": "Schecter",
+    "currentPrice": 117771,
+    "originalPrice": 117771,
+    "discountPercent": 0,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/schecter-electric-guitars-black-cherry-schecter-hellraiser-c1-fr-electric-guitar-33388484853939_540x.jpeg?v=1689623817&width=1500",
+    "productUrl": "https://www.bajaao.com/products/schecter-hellraiser-c1-fr-electric-guitar?variant=1004440367",
+    "inStock": true,
+    "priceHistory": [
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 117771
+      }
+    ],
+    "firstSeen": "2026-12-15T18:56:44.428Z"
+  },
+  {
+    "id": "schecter-damien-platinum-6-string-electric-guitar",
+    "name": "Schecter Damien Platinum 6 String Electric Guitar",
+    "brand": "Schecter",
+    "currentPrice": 84660,
+    "originalPrice": 84660,
+    "discountPercent": 0,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/schecter-electric-guitars-satin-black-schecter-damien-platinum-6-string-electric-guitar-1190654203_540x.jpg?v=1768210808&width=1500",
+    "productUrl": "https://www.bajaao.com/products/schecter-damien-platinum-6-string-electric-guitar?variant=42873126813875",
+    "inStock": true,
+    "priceHistory": [
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 84660
+      }
+    ],
+    "firstSeen": "2026-12-15T18:56:44.428Z"
+  },
+  {
+    "id": "schecter-e-1-fr-s-special-edition-6-string-electric-guitar",
+    "name": "Schecter E-1 FR-S Special Edition 6 String Electric Guitar",
+    "brand": "Schecter",
+    "currentPrice": 154252,
+    "originalPrice": 154252,
+    "discountPercent": 0,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0657/6821/files/schecter-electric-guitars-schecter-e-1-fr-s-special-edition-6-string-electric-guitar-33911192486067_540x.jpg?v=1701937489&width=1500",
+    "productUrl": "https://www.bajaao.com/products/schecter-e-1-fr-s-special-edition-6-string-electric-guitar?variant=42879226642611",
+    "inStock": true,
+    "priceHistory": [
+      {
+        "date": "2026-12-15T18:56:44.428Z",
+        "price": 154252
+      }
+    ],
+    "firstSeen": "2026-12-15T18:56:44.428Z"
   }
 ]
